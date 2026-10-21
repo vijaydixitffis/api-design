@@ -35,15 +35,11 @@
       "underscore": "1.13.8"
     },
     "qs": "6.16.0",
-    "serialize-javascript": "7.1.1",
+    "serialize-javascript": "7.1.2",
     "nth-check": "2.1.1",
     "postcss": "8.5.28",
     "uuid": "11.1.1",
-    "svgo": {
-      "css-select": {
-        "nth-check": "2.1.1"
-      }
-    },
+    "svgo": "2.8.4",
     "css-select": {
       "nth-check": "2.1.1"
     },
@@ -57,6 +53,18 @@
     },
     "css-minimizer-webpack-plugin": {
       "serialize-javascript": "7.1.1"
+    },
+    "shell-quote": "1.12.0",
+    "source-map-js": "1.2.2",
+    "compression": "1.8.2",
+    "@tootallnate/once": "2.0.1",
+    "postcss-selector-parser": "7.1.7",
+    "proxy-addr": "2.0.8",
+    "minimatch@3": {
+      "brace-expansion": "1.1.21"
+    },
+    "minimatch@5": {
+      "brace-expansion": "2.1.7"
     }
   },
   "eslintConfig": {
